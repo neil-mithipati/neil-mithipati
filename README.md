@@ -1,10 +1,10 @@
 # Hi, I'm Neil 👋
 
 ## What I Build
-AI agents that automate my personal and PM workflows.
+AI agents that automate my personal workflows
 
 ## What I'm Working on
-- 🛠️ Paid — Upload a receipt and automatically charge everyone what they owe
+- 🛠️ Open Tab — Upload a receipt and automatically charge everyone what they owe
 - 📚 Learning how to effectively, efficiently, ethically, and safely deploy AI agents across my workflows
 - 🤝 Looking for an AI PM role in enterprises and late-stage startups, prior experience in AdTech B2B and FinTech B2B
 
